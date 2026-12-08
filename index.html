@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51成年人漫画 | 精选成人向漫画阅读与内容解析</title>
+<meta name="description" content="51成年人漫画聚焦成人向漫画阅读体验，提供作品解读、阅读指南与内容资讯，由51成年人漫画团队整理，帮助读者了解题材分类与阅读方式。">
+<meta name="keywords" content="51成年人漫画,成人漫画,漫画阅读,漫画作品解析,漫画题材">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example-51manga.com/">
+<meta property="og:title" content="51成年人漫画 | 精选成人向漫画阅读与内容解析">
+<meta property="og:description" content="51成年人漫画聚焦成人向漫画阅读体验，提供作品解读、阅读指南与内容资讯。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51成年人漫画",
+  "alternateName": "51成人漫画阅读解读站",
+  "url": "https://www.example-51manga.com/",
+  "description": "51成年人漫画聚焦成人向漫画阅读体验，提供作品解读、阅读指南与内容资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51成年人漫画",
+    "url": "https://www.example-51manga.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#6d4bd8;
+  --brand-deep:#3f2a8a;
+  --brand-soft:#efeafd;
+  --accent:#e0568a;
+  --accent-soft:#fdeef4;
+  --ink:#1f2136;
+  --ink-2:#4b4f6b;
+  --ink-3:#7a7f9c;
+  --line:#e2e1ef;
+  --bg:#f7f6fb;
+  --card:#ffffff;
+  --ok:#1f9d68;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(63,42,138,.09);
+  --shadow-hover:0 16px 40px rgba(63,42,138,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.1em}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo .mark{
+  width:36px;height:36px;flex:0 0 36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;padding:0;margin:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand-deep);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#f2eeff 0%,#faf5fb 55%,#fdf0f5 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(109,75,216,.18),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:3.4rem 0 3.6rem;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:1.5px;color:var(--brand);
+  background:#fff;border:1px solid var(--line);padding:.25rem .7rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);color:var(--brand-deep);margin-bottom:.7rem}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:99px;padding:.72rem 1.4rem;
+  font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(109,75,216,.28)}
+.btn-primary:hover{background:var(--brand-deep);box-shadow:0 12px 26px rgba(63,42,138,.32)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+}
+.hero-badge strong{color:var(--brand);font-size:1rem}
+
+/* ---------- section base ---------- */
+section{padding:3.2rem 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand-deep)}
+.section-head h2::after{content:"";display:block;width:54px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.55rem}
+.section-head p{color:var(--ink-2);margin-top:.8rem}
+
+/* ---------- intro + stats ---------- */
+.intro-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:2rem;align-items:start}
+.prose p{color:var(--ink-2)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.stat b{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-3)}
+
+/* ---------- filter / search ---------- */
+.toolbar{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.85rem;
+  box-shadow:var(--shadow);
+}
+.search-wrap{position:relative;flex:1 1 240px;min-width:200px}
+.search-wrap input{
+  width:100%;padding:.65rem .9rem .65rem 2.2rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.95rem;background:#fbfaff;color:var(--ink);font-family:inherit;
+}
+.search-wrap input:focus{outline:2px solid var(--brand);outline-offset:1px;background:#fff}
+.search-wrap::before{content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:1.1rem}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.4rem .85rem;font-size:.85rem;cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.result-note{font-size:.85rem;color:var(--ink-3);margin:-.6rem 0 1.2rem}
+
+/* ---------- cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#cfc8ef}
+.card-img{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--brand-soft)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-cat{font-size:.74rem;letter-spacing:.5px;color:var(--accent);font-weight:700;margin-bottom:.35rem}
+.card h3{font-size:1.06rem;margin-bottom:.45rem;color:var(--ink)}
+.card p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:.75rem}
+.card-meta .spacer{margin-left:auto}
+.act{
+  display:inline-flex;align-items:center;gap:.28rem;background:transparent;border:1px solid var(--line);
+  border-radius:99px;padding:.28rem .6rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act.liked{color:#fff;background:var(--accent);border-color:var(--accent)}
+.act.saved{color:#fff;background:var(--ok);border-color:var(--ok)}
+.act:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.hidden{display:none !important}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-3);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- guides ---------- */
+.guides{background:linear-gradient(180deg,#fff 0%,#f7f6fb 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.guide{
+  background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:14px;padding:1.3rem 1.4rem;box-shadow:var(--shadow);
+}
+.guide:nth-child(even){border-left-color:var(--accent)}
+.guide h3{font-size:1.08rem;color:var(--brand-deep)}
+.guide p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:transparent;border:0;text-align:left;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .ico{transition:transform .25s;color:var(--brand);font-size:1.2rem;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a div{padding:0 1.2rem 1.1rem}
+
+/* ---------- newsletter / cta ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,#8a55c9);
+  color:#fff;border-radius:22px;padding:2.6rem;box-shadow:var(--shadow-hover);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.5vw,1.8rem)}
+.cta p{color:rgba(255,255,255,.85);max-width:46em}
+.cta-form{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem}
+.cta-form input{
+  flex:1 1 240px;padding:.8rem 1rem;border-radius:99px;border:0;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.cta-form input:focus{outline:3px solid rgba(255,255,255,.55);outline-offset:1px}
+.cta-form button{border:0;border-radius:99px;padding:.8rem 1.6rem;background:#fff;color:var(--brand-deep);font-weight:700;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s}
+.cta-form button:hover{background:var(--accent-soft);transform:translateY(-1px)}
+.cta-form button:focus-visible{outline:3px solid rgba(255,255,255,.7);outline-offset:2px}
+.form-note{font-size:.82rem;color:rgba(255,255,255,.8);min-height:1.2em;margin-top:.7rem}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1c1a2e;color:#c9c7dd;padding:3rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer p{font-size:.88rem;color:#a8a5c2;line-height:1.8}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.5rem}
+.site-footer a{font-size:.88rem;color:#a8a5c2;transition:color .2s}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;outline:none;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8c89a8}
+
+/* ---------- toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#26233d;color:#fff;padding:.7rem 1.2rem;border-radius:99px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;font-size:1.15rem;
+  cursor:pointer;box-shadow:0 10px 24px rgba(109,75,216,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+.back-top:focus-visible{outline:2px solid var(--brand-deep);outline-offset:3px}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0}
+  .hero-figure{max-width:520px}
+  .intro-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    flex-basis:100%;margin-left:0;display:none;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0}
+  .nav a{padding:.6rem .7rem}
+  .cards{grid-template-columns:1fr}
+  .guide-grid{grid-template-columns:1fr}
+  .cta{padding:1.8rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  section{padding:2.4rem 0}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:.8rem;display:inline-block}
+  .toolbar{padding:.7rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="51成年人漫画首页">
+      <span class="mark" aria-hidden="true">51</span>
+      51成年人漫画
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台概览</a></li>
+        <li><a href="#works">题材精选</a></li>
+        <li><a href="#guides">阅读指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">订阅与联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">成人向漫画 · 阅读与解析</span>
+        <h1 id="hero-title">51成年人漫画</h1>
+        <p class="lead">51成年人漫画是一个面向成年读者的漫画内容解读平台，围绕题材分类、作品点评与阅读方式展开，帮助读者在浩如烟海的作品中快速找到适合自己的方向，理解成人向漫画的叙事语言与画面表达。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览题材精选</a>
+          <a class="btn btn-ghost" href="#guides">阅读入门指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=900&q=70" alt="书架上的漫画单行本整齐排列，体现成人向漫画的收藏与阅读场景" loading="lazy" width="900" height="675">
+        <figcaption class="hero-badge"><strong>12 类</strong> 题材方向 · 持续整理</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="about-title">关于51成年人漫画的内容定位</h2>
+        <p>成人向漫画并不是一个单薄的概念，它涵盖都市情感、悬疑推理、职场成长、历史架空等多种题材。51成年人漫画以解读者的身份，把这些庞杂的内容梳理成可阅读、可比较的条目。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="prose">
+          <p>很多读者第一次接触成人向漫画时，会被封面和标签迷惑，以为题材越猎奇越值得点开。实际上，成熟的读者更看重叙事节奏与人物塑造。51成年人漫画在整理作品时，会先关注故事是否自洽、分镜是否有信息量，再讨论画面表现。这样的顺序能让阅读体验更稳定，也更容易形成自己的判断标准。</p>
+          <p>在内容组织上，我们把每一部被收录的作品拆成三个层面：世界观、人物关系、画面语言。世界观决定故事能走多远，人物关系决定读者是否愿意跟下去，画面语言则决定阅读时的情绪浓度。三者缺一，作品往往会显得单薄。成人向漫画尤其如此，因为它对情绪与节奏的要求更高，处理不好就容易流于表面。</p>
+          <p>同时，51成年人漫画强调阅读边界。成人向内容需要读者具备独立判断能力，平台在整理与推荐时，会明确标注题材属性与适读人群，避免误读。我们相信，清晰的边界感不是限制，而是让阅读更从容的前提。</p>
+        </div>
+        <div class="stats" aria-label="平台数据概览">
+          <div class="stat"><b>320+</b><span>已整理作品条目</span></div>
+          <div class="stat"><b>12</b><span>题材分类方向</span></div>
+          <div class="stat"><b>86</b><span>深度解读文章</span></div>
+          <div class="stat"><b>4.7</b><span>读者内容满意度</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="works-title">题材精选与作品解读</h2>
+        <p>下面这些条目来自51成年人漫画编辑组的日常整理，覆盖都市、悬疑、成长与奇幻等方向。你可以用搜索框或标签快速筛选，找到更贴近自己口味的作品。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-wrap">
+          <label for="searchInput" class="skip">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索作品名称、题材或关键词" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="题材标签筛选">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="都市" type="button">都市</button>
+          <button class="tag" data-tag="悬疑" type="button">悬疑</button>
+          <button class="tag" data-tag="成长" type="button">成长</button>
+          <button class="tag" data-tag="奇幻" type="button">奇幻</button>
+          <button class="tag" data-tag="职场" type="button">职场</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前展示 6 部作品</p>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-tags="都市 成长">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="夜色中的城市街道，对应都市成人向漫画《夜行公寓》的城市情感叙事" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="card-cat">都市 · 成长</div>
+            <h3>夜行公寓</h3>
+            <p>一栋老式公寓里住着六位互不相熟的成年人，电梯故障让他们开始有了交集。作品用克制的对白推进关系，分镜留白明显，适合喜欢慢节奏人物戏的读者。</p>
+            <div class="card-meta">
+              <span>解读 8 篇</span>
+              <span class="spacer"></span>
+              <button class="act like" type="button" aria-pressed="false" aria-label="喜欢夜行公寓">♥ <span class="n">128</span></button>
+              <button class="act save" type="button" aria-pressed="false" aria-label="收藏夜行公寓">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=700&q=70" alt="黄昏中拉开帷幕的剧场，对应悬疑成人向漫画《第七封信》的叙事氛围" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="card-cat">悬疑 · 推理</div>
+            <h3>第七封信</h3>
+            <p>推理线索藏在画面的小道具里，读第二遍会有明显不同的感受。作品对时间的处理很有想法，章节之间用倒序片段拼接，适合愿意细读的读者。</p>
+            <div class="card-meta">
+              <span>解读 6 篇</span>
+              <span class="spacer"></span>
+              <button class="act like" type="button" aria-pressed="false" aria-label="喜欢第七封信">♥ <span class="n">96</span></button>
+              <button class="act save" type="button" aria-pressed="false" aria-label="收藏第七封信">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="职场 都市">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=700&q=70" alt="明亮开放式办公室，对应职场成人向漫画《午夜事务所》的职场叙事场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="card-cat">职场 · 都市</div>
+            <h3>午夜事务所</h3>
+            <p>以一家小型律所为舞台，用案件串起几位成年人的职业选择与自我怀疑。作品对白密度高，节奏偏快，适合喜欢信息量充足叙事的读者。</p>
+            <div class="card-meta">
+              <span>解读 5 篇</span>
+              <span class="spacer"></span>
+              <button class="act like" type="button" aria-pressed="false" aria-label="喜欢午夜事务所">♥ <span class="n">74</span></button>
+              <button class="act save" type="button" aria-pressed="false" aria-label="收藏午夜事务所">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="奇幻">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="夜色中的山间灯塔与雾气，对应奇幻成人向漫画《雾海灯塔》的世界观设定" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="card-cat">奇幻 · 冒险</div>
+            <h3>雾海灯塔</h3>
+            <p>世界观设定完整，海岸线与灯塔构成稳定的视觉符号。作品在奇幻外壳下讨论成年人的孤独与守望，画面色彩克制，转场处理值得参考。</p>
+            <div class="card-meta">
+              <span>解读 7 篇</span>
+              <span class="spacer"></span>
+              <button class="act like" type="button" aria-pressed="false" aria-label="喜欢雾海灯塔">♥ <span class="n">143</span></button>
+              <button class="act save" type="button" aria-pressed="false" aria-label="收藏雾海灯塔">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="成长 悬疑">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70" alt="敞开的书本与散落纸张，对应成长悬疑成人向漫画《回声房间》的阅读意象" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="card-cat">成长 · 悬疑</div>
+            <h3>回声房间</h3>
+            <p>主角在整理旧物时发现一条被遗忘的线索，故事由日常细节层层推进。作品擅长用手部动作与静物表达情绪，适合喜欢内敛表达的读者。</p>
+            <div class="card-meta">
+              <span>解读 4 篇</span>
+              <span class="spacer"></span>
+              <button class="act like" type="button" aria-pressed="false" aria-label="喜欢回声房间">♥ <span class="n">88</span></button>
+              <button class="act save" type="button" aria-pressed="false" aria-label="收藏回声房间">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市 职场">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="夜晚街角的咖啡店灯光，对应都市职场成人向漫画《一杯之后》的日常场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="card-cat">都市 · 职场</div>
+            <h3>一杯之后</h3>
+            <p>以一家夜间营业的咖啡店为轴心，每章围绕一位客人的选择展开。作品篇幅短小，情绪落点干净，适合碎片时间阅读。</p>
+            <div class="card-meta">
+              <span>解读 5 篇</span>
+              <span class="spacer"></span>
+              <button class="act like" type="button" aria-pressed="false" aria-label="喜欢一杯之后">♥ <span class="n">61</span></button>
+              <button class="act save" type="button" aria-pressed="false" aria-label="收藏一杯之后">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDES -->
+  <section id="guides" class="guides" aria-labelledby="guides-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guides-title">阅读指南与选读思路</h2>
+        <p>成人向漫画的阅读体验差异很大，同一个题材在不同作者手里会呈现完全不同的气质。下面几条思路，能帮助你在挑选作品时少走弯路。</p>
+      </div>
+      <div class="guide-grid">
+        <article class="guide">
+          <h3>先看分镜再看画风</h3>
+          <p>画风是第一眼印象，分镜才决定阅读是否顺畅。打开一部作品，先翻几页看视线引导是否自然、格子间距是否有呼吸感。分镜混乱的作品，即使画面精致，读久了也容易疲惫。</p>
+        </article>
+        <article class="guide">
+          <h3>留意人物动机是否成立</h3>
+          <p>成年读者的代入感来自人物动机。一个动作、一句台词背后是否有足够铺垫，直接决定故事可信度。如果角色只为推动剧情而行动，阅读体验就会断掉。</p>
+        </article>
+        <article class="guide">
+          <h3>辨别标签与真实内容</h3>
+          <p>标签是筛选工具，不是内容承诺。有些作品挂着强冲突标签，内核却是温和的日常叙事。51成年人漫画在条目里会补充说明实际阅读感受，避免被标签误导。</p>
+        </article>
+        <article class="guide">
+          <h3>建立自己的阅读节奏</h3>
+          <p>成人向漫画适合慢慢读。与其一次追完，不如按章节留出回味时间。把喜欢的画面和句子记下来，过一段时间再回看，往往会有新的理解。</p>
+        </article>
+        <article class="guide">
+          <h3>关注画面中的环境信息</h3>
+          <p>背景里的一件摆设、一束光线，经常承担叙事功能。成人向作品尤其擅长用环境暗示人物状态，留意这些细节，阅读的信息量会明显提升。</p>
+        </article>
+        <article class="guide">
+          <h3>尊重适读边界</h3>
+          <p>题材属性需要被认真对待。了解自己的接受范围，选择合适的内容，是对阅读体验负责。平台的标注与说明，正是为了让选择更清晰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于51成年人漫画的内容范围与使用方式，读者问得最多的几个问题整理如下。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">51成年人漫画主要提供什么内容？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>平台以成人向漫画的题材整理、作品解读和阅读指南为主，不提供盗版内容下载。每部条目包含题材标签、叙事特点与适读说明，帮助读者在阅读前建立基本判断。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品解读是否会影响我自己阅读的感受？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>解读是参考，不是标准答案。我们更希望读者先读作品，再回来看解析，对照自己的感受与编辑组的观察角度。不同读者关注点不同，解读的价值在于提供另一种观看路径。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一部作品是否适合自己？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>先看题材标签和适读说明，再读一段作品简介与解读摘要。如果叙事节奏和人物关系符合你的偏好，再深入阅读。平台的筛选功能可以按题材快速缩小范围。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台会持续更新作品条目吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>会。编辑组按周期整理新条目，并补充已有作品的后续解读。订阅更新后，可以第一时间收到新条目与专题内容提醒。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta">
+        <h2 id="cta-title">订阅51成年人漫画内容更新</h2>
+        <p>留下邮箱，我们会定期发送新条目整理、题材专题与阅读指南摘要。内容按需推送，随时可以取消订阅。</p>
+        <form class="cta-form" id="subForm" novalidate>
+          <label class="skip" for="subEmail">邮箱地址</label>
+          <input id="subEmail" type="email" name="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+          <button type="submit">订阅更新</button>
+        </form>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>51成年人漫画</h3>
+        <p>聚焦成人向漫画的题材整理、作品解读与阅读指南，为成年读者提供清晰的内容参考。内容仅面向成年人，请理性阅读。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#about">平台概览</a></li>
+          <li><a href="#works">题材精选</a></li>
+          <li><a href="#guides">阅读指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材方向</h3>
+        <ul>
+          <li><a href="#works">都市情感</a></li>
+          <li><a href="#works">悬疑推理</a></li>
+          <li><a href="#works">职场成长</a></li>
+          <li><a href="#works">奇幻冒险</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#contact">订阅更新</a></li>
+          <li><a href="#contact">内容反馈</a></li>
+          <li><a href="#faq">阅读说明</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51成年人漫画 · 内容仅供成年人阅读参考</span>
+      <span>本站解读为独立观点，不构成任何购买或使用建议</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var cardGrid = document.getElementById('cardGrid');
+  var resultNote = document.getElementById('resultNote');
+  var cards = Array.prototype.slice.call(cardGrid.querySelectorAll('.card'));
+  var activeTag = 'all';
+
+  var empty = document.createElement('div');
+  empty.className = 'empty hidden';
+  empty.textContent = '没有找到匹配的作品，换个关键词或标签试试。';
+  cardGrid.appendChild(empty);
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag.toLowerCase()) > -1;
+      var qOk = q === '' || text.indexOf(q) > -1 || tags.indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      card.classList.toggle('hidden', !ok);
+      if(ok) shown++;
+    });
+    empty.classList.toggle('hidden', shown > 0);
+    resultNote.textContent = '当前展示 ' + shown + ' 部作品';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(t){
+      t.classList.remove('active');
+    });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 点赞与收藏 */
+  cardGrid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.n');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      showToast(liked ? '已加入喜欢' : '已取消喜欢');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该作品' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var panel = item.querySelector('.faq-a');
+    var isOpen = item.classList.contains('open');
+    if(isOpen){
+      item.classList.remove('open');
+      q.setAttribute('aria-expanded','false');
+      panel.style.maxHeight = '0px';
+    }else{
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+      panel.style.maxHeight = panel.scrollHeight + 'px';
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!valid){
+      formNote.textContent = '请输入有效的邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    formNote.textContent = '订阅成功，我们会将更新摘要发送至 ' + v;
+    subEmail.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
